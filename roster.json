@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-02T02:35:23.613Z",
-  "expires_at": "2026-12-02T06:35:23.613Z",
+  "verified_at": "2026-12-03T02:21:25.096Z",
+  "expires_at": "2026-12-03T06:21:25.096Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -34,18 +34,18 @@
       "slot": "bench"
     },
     {
-      "player_id": "12489",
-      "name": "RJ Harvey",
-      "position": "RB",
-      "team": "DEN",
-      "injury_status": "IR",
-      "slot": "reserve"
-    },
-    {
       "player_id": "12519",
       "name": "Luther Burden III",
       "position": "WR",
       "team": "CHI",
+      "injury_status": null,
+      "slot": "starter"
+    },
+    {
+      "player_id": "12524",
+      "name": "Shedeur Sanders",
+      "position": "QB",
+      "team": "CLE",
       "injury_status": null,
       "slot": "starter"
     },
@@ -58,19 +58,19 @@
       "slot": "bench"
     },
     {
-      "player_id": "13285",
-      "name": "Malachi Fields",
-      "position": "WR",
-      "team": "NYG",
-      "injury_status": null,
-      "slot": "bench"
-    },
-    {
       "player_id": "13337",
       "name": "Emmett Johnson",
       "position": "RB",
       "team": "KC",
       "injury_status": null,
+      "slot": "bench"
+    },
+    {
+      "player_id": "13346",
+      "name": "Denzel Boston",
+      "position": "WR",
+      "team": "CLE",
+      "injury_status": "Questionable",
       "slot": "bench"
     },
     {
@@ -103,7 +103,7 @@
       "position": "QB",
       "team": "CIN",
       "injury_status": "Questionable",
-      "slot": "starter"
+      "slot": "bench"
     },
     {
       "player_id": "7564",
@@ -118,7 +118,7 @@
       "name": "Kenneth Walker III",
       "position": "RB",
       "team": "KC",
-      "injury_status": "Out",
+      "injury_status": null,
       "slot": "starter"
     },
     {
@@ -126,6 +126,14 @@
       "name": "Brian Robinson Jr.",
       "position": "RB",
       "team": "ATL",
+      "injury_status": "IR",
+      "slot": "reserve"
+    },
+    {
+      "player_id": "8205",
+      "name": "Isiah Pacheco",
+      "position": "RB",
+      "team": "DET",
       "injury_status": "IR",
       "slot": "reserve"
     },
@@ -138,14 +146,6 @@
       "slot": "starter"
     },
     {
-      "player_id": "CHI",
-      "name": "Chicago Bears",
-      "position": "DEF",
-      "team": "CHI",
-      "injury_status": null,
-      "slot": "bench"
-    },
-    {
       "player_id": "PHI",
       "name": "Philadelphia Eagles",
       "position": "DEF",
@@ -155,7 +155,7 @@
     }
   ],
   "starter_ids": [
-    "6770",
+    "12524",
     "9221",
     "8151",
     "7564",
