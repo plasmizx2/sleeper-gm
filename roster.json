@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-04T14:53:23.160Z",
-  "expires_at": "2026-12-04T18:53:23.160Z",
+  "verified_at": "2026-12-04T22:31:28.430Z",
+  "expires_at": "2026-12-05T02:31:28.430Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -30,8 +30,16 @@
       "name": "Cam Skattebo",
       "position": "RB",
       "team": "NYG",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "slot": "bench"
+    },
+    {
+      "player_id": "12499",
+      "name": "Elic Ayomanor",
+      "position": "WR",
+      "team": "TEN",
+      "injury_status": null,
+      "slot": "starter"
     },
     {
       "player_id": "12519",
@@ -39,7 +47,7 @@
       "position": "WR",
       "team": "CHI",
       "injury_status": null,
-      "slot": "starter"
+      "slot": "bench"
     },
     {
       "player_id": "13269",
@@ -94,16 +102,8 @@
       "name": "Joe Burrow",
       "position": "QB",
       "team": "CIN",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "slot": "starter"
-    },
-    {
-      "player_id": "6806",
-      "name": "J.K. Dobbins",
-      "position": "RB",
-      "team": null,
-      "injury_status": null,
-      "slot": "bench"
     },
     {
       "player_id": "7564",
@@ -159,7 +159,7 @@
     "9221",
     "8151",
     "13346",
-    "12519",
+    "12499",
     "4217",
     "1466",
     "11635",
