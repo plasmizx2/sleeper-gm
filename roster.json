@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-05T18:01:37.575Z",
-  "expires_at": "2026-12-05T22:01:37.575Z",
+  "verified_at": "2026-12-06T00:07:37.713Z",
+  "expires_at": "2026-12-06T04:07:37.713Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -39,7 +39,7 @@
       "position": "WR",
       "team": "TEN",
       "injury_status": null,
-      "slot": "starter"
+      "slot": "bench"
     },
     {
       "player_id": "12519",
@@ -47,7 +47,7 @@
       "position": "WR",
       "team": "CHI",
       "injury_status": null,
-      "slot": "bench"
+      "slot": "starter"
     },
     {
       "player_id": "13269",
@@ -159,7 +159,7 @@
     "9221",
     "8151",
     "13346",
-    "12499",
+    "12519",
     "4217",
     "1466",
     "11635",
