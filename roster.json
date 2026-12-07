@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-06T17:53:25.604Z",
-  "expires_at": "2026-12-06T21:53:25.604Z",
+  "verified_at": "2026-12-07T00:14:55.900Z",
+  "expires_at": "2026-12-07T04:14:55.900Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -18,6 +18,14 @@
   "advice_policy": "Before player-specific advice, verify this snapshot is unexpired and matches plasmiz and this league. If stale, missing, or unavailable, retrieve the current roster directly from Sleeper or withhold player-specific advice. Absence means not currently rostered. Injury status is a snapshot, not a game-day guarantee.",
   "players": [
     {
+      "player_id": "11603",
+      "name": "AJ Barner",
+      "position": "TE",
+      "team": "SEA",
+      "injury_status": null,
+      "slot": "bench"
+    },
+    {
       "player_id": "11635",
       "name": "Ladd McConkey",
       "position": "WR",
@@ -31,14 +39,6 @@
       "position": "RB",
       "team": "NYG",
       "injury_status": "Out",
-      "slot": "bench"
-    },
-    {
-      "player_id": "12499",
-      "name": "Elic Ayomanor",
-      "position": "WR",
-      "team": "TEN",
-      "injury_status": null,
       "slot": "bench"
     },
     {
@@ -142,7 +142,7 @@
       "name": "Jahmyr Gibbs",
       "position": "RB",
       "team": "DET",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "slot": "starter"
     },
     {
