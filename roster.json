@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-08T10:57:22.445Z",
-  "expires_at": "2026-12-08T14:57:22.445Z",
+  "verified_at": "2026-12-08T23:35:04.183Z",
+  "expires_at": "2026-12-09T03:35:04.183Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -17,6 +17,14 @@
   ],
   "advice_policy": "Before player-specific advice, verify this snapshot is unexpired and matches plasmiz and this league. If stale, missing, or unavailable, retrieve the current roster directly from Sleeper or withhold player-specific advice. Absence means not currently rostered. Injury status is a snapshot, not a game-day guarantee.",
   "players": [
+    {
+      "player_id": "10213",
+      "name": "Tre Tucker",
+      "position": "WR",
+      "team": "LV",
+      "injury_status": null,
+      "slot": "bench"
+    },
     {
       "player_id": "11635",
       "name": "Ladd McConkey",
@@ -34,6 +42,14 @@
       "slot": "bench"
     },
     {
+      "player_id": "12489",
+      "name": "RJ Harvey",
+      "position": "RB",
+      "team": "DEN",
+      "injury_status": null,
+      "slot": "bench"
+    },
+    {
       "player_id": "12519",
       "name": "Luther Burden III",
       "position": "WR",
@@ -47,7 +63,7 @@
       "position": "QB",
       "team": "LV",
       "injury_status": null,
-      "slot": "bench"
+      "slot": "starter"
     },
     {
       "player_id": "13337",
@@ -56,14 +72,6 @@
       "team": "KC",
       "injury_status": null,
       "slot": "bench"
-    },
-    {
-      "player_id": "13346",
-      "name": "Denzel Boston",
-      "position": "WR",
-      "team": "CLE",
-      "injury_status": null,
-      "slot": "starter"
     },
     {
       "player_id": "13968",
@@ -95,14 +103,6 @@
       "position": "QB",
       "team": "CIN",
       "injury_status": null,
-      "slot": "starter"
-    },
-    {
-      "player_id": "6806",
-      "name": "J.K. Dobbins",
-      "position": "RB",
-      "team": "JAX",
-      "injury_status": null,
       "slot": "bench"
     },
     {
@@ -111,7 +111,7 @@
       "position": "WR",
       "team": "CIN",
       "injury_status": null,
-      "slot": "bench"
+      "slot": "starter"
     },
     {
       "player_id": "8151",
@@ -155,14 +155,14 @@
     }
   ],
   "starter_ids": [
-    "6770",
+    "13269",
     "9221",
     "8151",
-    "13346",
-    "12519",
+    "11635",
+    "7564",
     "4217",
     "1466",
-    "11635",
+    "12519",
     "13968",
     "PHI"
   ],
