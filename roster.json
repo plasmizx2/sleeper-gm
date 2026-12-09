@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-08T23:35:04.183Z",
-  "expires_at": "2026-12-09T03:35:04.183Z",
+  "verified_at": "2026-12-09T11:26:15.718Z",
+  "expires_at": "2026-12-09T15:26:15.718Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -38,7 +38,7 @@
       "name": "Cam Skattebo",
       "position": "RB",
       "team": "NYG",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "slot": "bench"
     },
     {
