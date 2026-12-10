@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-09T11:26:15.718Z",
-  "expires_at": "2026-12-09T15:26:15.718Z",
+  "verified_at": "2026-12-10T03:04:34.732Z",
+  "expires_at": "2026-12-10T07:04:34.732Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -42,20 +42,20 @@
       "slot": "bench"
     },
     {
-      "player_id": "12489",
-      "name": "RJ Harvey",
-      "position": "RB",
-      "team": "DEN",
-      "injury_status": null,
-      "slot": "bench"
-    },
-    {
       "player_id": "12519",
       "name": "Luther Burden III",
       "position": "WR",
       "team": "CHI",
       "injury_status": null,
       "slot": "starter"
+    },
+    {
+      "player_id": "12533",
+      "name": "Jacory Croskey-Merritt",
+      "position": "RB",
+      "team": "WAS",
+      "injury_status": null,
+      "slot": "bench"
     },
     {
       "player_id": "13269",
@@ -102,7 +102,7 @@
       "name": "Joe Burrow",
       "position": "QB",
       "team": "CIN",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "slot": "bench"
     },
     {
