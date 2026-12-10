@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-10T03:04:34.732Z",
-  "expires_at": "2026-12-10T07:04:34.732Z",
+  "verified_at": "2026-12-10T18:15:06.231Z",
+  "expires_at": "2026-12-10T22:15:06.231Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -17,14 +17,6 @@
   ],
   "advice_policy": "Before player-specific advice, verify this snapshot is unexpired and matches plasmiz and this league. If stale, missing, or unavailable, retrieve the current roster directly from Sleeper or withhold player-specific advice. Absence means not currently rostered. Injury status is a snapshot, not a game-day guarantee.",
   "players": [
-    {
-      "player_id": "10213",
-      "name": "Tre Tucker",
-      "position": "WR",
-      "team": "LV",
-      "injury_status": null,
-      "slot": "bench"
-    },
     {
       "player_id": "11635",
       "name": "Ladd McConkey",
@@ -47,7 +39,7 @@
       "position": "WR",
       "team": "CHI",
       "injury_status": null,
-      "slot": "starter"
+      "slot": "bench"
     },
     {
       "player_id": "12533",
@@ -86,6 +78,14 @@
       "name": "Travis Kelce",
       "position": "TE",
       "team": "KC",
+      "injury_status": null,
+      "slot": "starter"
+    },
+    {
+      "player_id": "3214",
+      "name": "Hunter Henry",
+      "position": "TE",
+      "team": "NE",
       "injury_status": null,
       "slot": "starter"
     },
@@ -162,7 +162,7 @@
     "7564",
     "4217",
     "1466",
-    "12519",
+    "3214",
     "13968",
     "PHI"
   ],
