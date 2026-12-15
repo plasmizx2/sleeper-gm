@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-14T19:20:11.623Z",
-  "expires_at": "2026-12-14T23:20:11.623Z",
+  "verified_at": "2026-12-15T15:26:54.294Z",
+  "expires_at": "2026-12-15T19:26:54.294Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
   "league_id": "1413584821648687104",
   "league_name": "WET WILLYS",
   "season": "2026",
-  "week": 14,
+  "week": 15,
   "roster_id": 1,
   "source_urls": [
     "https://api.sleeper.app/v1/user/plasmiz",
@@ -31,7 +31,7 @@
       "position": "WR",
       "team": "CHI",
       "injury_status": null,
-      "slot": "bench"
+      "slot": "starter"
     },
     {
       "player_id": "12533",
@@ -39,15 +39,7 @@
       "position": "RB",
       "team": "WAS",
       "injury_status": null,
-      "slot": "starter"
-    },
-    {
-      "player_id": "13269",
-      "name": "Fernando Mendoza",
-      "position": "QB",
-      "team": "LV",
-      "injury_status": null,
-      "slot": "starter"
+      "slot": "bench"
     },
     {
       "player_id": "13337",
@@ -58,14 +50,6 @@
       "slot": "bench"
     },
     {
-      "player_id": "13968",
-      "name": "Drew Stevens",
-      "position": "K",
-      "team": "WAS",
-      "injury_status": null,
-      "slot": "starter"
-    },
-    {
       "player_id": "1466",
       "name": "Travis Kelce",
       "position": "TE",
@@ -74,10 +58,10 @@
       "slot": "starter"
     },
     {
-      "player_id": "3214",
-      "name": "Hunter Henry",
-      "position": "TE",
-      "team": "NE",
+      "player_id": "1945",
+      "name": "Chris Boswell",
+      "position": "K",
+      "team": "PIT",
       "injury_status": null,
       "slot": "starter"
     },
@@ -95,7 +79,7 @@
       "position": "QB",
       "team": "CIN",
       "injury_status": null,
-      "slot": "bench"
+      "slot": "starter"
     },
     {
       "player_id": "7564",
@@ -104,6 +88,14 @@
       "team": "CIN",
       "injury_status": null,
       "slot": "starter"
+    },
+    {
+      "player_id": "7567",
+      "name": "Kenny Gainwell",
+      "position": "RB",
+      "team": "TB",
+      "injury_status": "IR",
+      "slot": "reserve"
     },
     {
       "player_id": "8132",
@@ -130,33 +122,49 @@
       "slot": "reserve"
     },
     {
+      "player_id": "8205",
+      "name": "Isiah Pacheco",
+      "position": "RB",
+      "team": "DET",
+      "injury_status": null,
+      "slot": "bench"
+    },
+    {
       "player_id": "9221",
       "name": "Jahmyr Gibbs",
       "position": "RB",
       "team": "DET",
       "injury_status": "Out",
+      "slot": "starter"
+    },
+    {
+      "player_id": "9756",
+      "name": "Jordan Addison",
+      "position": "WR",
+      "team": "MIN",
+      "injury_status": null,
       "slot": "bench"
     },
     {
-      "player_id": "PHI",
-      "name": "Philadelphia Eagles",
+      "player_id": "DET",
+      "name": "Detroit Lions",
       "position": "DEF",
-      "team": "PHI",
+      "team": "DET",
       "injury_status": null,
       "slot": "starter"
     }
   ],
   "starter_ids": [
-    "13269",
-    "12533",
+    "6770",
+    "9221",
     "8151",
     "11635",
     "7564",
     "4217",
     "1466",
-    "3214",
-    "13968",
-    "PHI"
+    "12519",
+    "1945",
+    "DET"
   ],
   "empty_starter_slots": 0
 }
