@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-16T19:27:58.394Z",
-  "expires_at": "2026-12-16T23:27:58.394Z",
+  "verified_at": "2026-12-17T01:47:13.941Z",
+  "expires_at": "2026-12-17T05:47:13.941Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -70,7 +70,7 @@
       "name": "Chris Boswell",
       "position": "K",
       "team": "PIT",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "slot": "starter"
     },
     {
