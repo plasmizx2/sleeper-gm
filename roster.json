@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-17T01:47:13.941Z",
-  "expires_at": "2026-12-17T05:47:13.941Z",
+  "verified_at": "2026-12-17T09:53:13.740Z",
+  "expires_at": "2026-12-17T13:53:13.740Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -23,7 +23,7 @@
       "position": "WR",
       "team": "LAC",
       "injury_status": null,
-      "slot": "starter"
+      "slot": "bench"
     },
     {
       "player_id": "12519",
@@ -31,7 +31,7 @@
       "position": "WR",
       "team": "CHI",
       "injury_status": null,
-      "slot": "starter"
+      "slot": "bench"
     },
     {
       "player_id": "12529",
@@ -71,7 +71,7 @@
       "position": "K",
       "team": "PIT",
       "injury_status": "Questionable",
-      "slot": "starter"
+      "slot": "bench"
     },
     {
       "player_id": "4217",
@@ -151,20 +151,20 @@
       "position": "DEF",
       "team": "DET",
       "injury_status": null,
-      "slot": "starter"
+      "slot": "bench"
     }
   ],
   "starter_ids": [
     "6770",
     "9221",
     "8151",
-    "11635",
+    "0",
     "7564",
     "4217",
     "1466",
-    "12519",
-    "1945",
-    "DET"
+    "0",
+    "0",
+    "0"
   ],
-  "empty_starter_slots": 0
+  "empty_starter_slots": 4
 }
