@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-23T10:04:08.298Z",
-  "expires_at": "2026-12-23T14:04:08.298Z",
+  "verified_at": "2026-12-23T19:00:20.766Z",
+  "expires_at": "2026-12-23T23:00:20.766Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -31,15 +31,7 @@
       "position": "WR",
       "team": "LAC",
       "injury_status": null,
-      "slot": "bench"
-    },
-    {
-      "player_id": "12499",
-      "name": "Elic Ayomanor",
-      "position": "WR",
-      "team": "TEN",
-      "injury_status": null,
-      "slot": "bench"
+      "slot": "starter"
     },
     {
       "player_id": "12519",
@@ -47,7 +39,7 @@
       "position": "WR",
       "team": "CHI",
       "injury_status": null,
-      "slot": "bench"
+      "slot": "starter"
     },
     {
       "player_id": "12529",
@@ -95,7 +87,7 @@
       "position": "K",
       "team": "BUF",
       "injury_status": null,
-      "slot": "bench"
+      "slot": "starter"
     },
     {
       "player_id": "7564",
@@ -104,6 +96,14 @@
       "team": "CIN",
       "injury_status": null,
       "slot": "starter"
+    },
+    {
+      "player_id": "7694",
+      "name": "Tommy Tremble",
+      "position": "TE",
+      "team": "CAR",
+      "injury_status": null,
+      "slot": "bench"
     },
     {
       "player_id": "8132",
@@ -143,20 +143,20 @@
       "position": "DEF",
       "team": "DET",
       "injury_status": null,
-      "slot": "bench"
+      "slot": "starter"
     }
   ],
   "starter_ids": [
     "6770",
     "9221",
     "8151",
-    "0",
+    "11635",
     "7564",
     "4217",
     "1466",
-    "0",
-    "0",
-    "0"
+    "12519",
+    "7042",
+    "DET"
   ],
-  "empty_starter_slots": 4
+  "empty_starter_slots": 0
 }
