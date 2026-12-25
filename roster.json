@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-24T18:45:11.647Z",
-  "expires_at": "2026-12-24T22:45:11.647Z",
+  "verified_at": "2026-12-25T01:21:13.395Z",
+  "expires_at": "2026-12-25T05:21:13.395Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -78,7 +78,7 @@
       "name": "Joe Burrow",
       "position": "QB",
       "team": "CIN",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "slot": "starter"
     },
     {
