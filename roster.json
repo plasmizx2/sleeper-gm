@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-26T01:12:10.351Z",
-  "expires_at": "2026-12-26T05:12:10.351Z",
+  "verified_at": "2026-12-26T10:01:59.969Z",
+  "expires_at": "2026-12-26T14:01:59.969Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -22,7 +22,7 @@
       "name": "Dalton Kincaid",
       "position": "TE",
       "team": "BUF",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "slot": "bench"
     },
     {
@@ -48,14 +48,6 @@
       "team": "NE",
       "injury_status": "IR",
       "slot": "reserve"
-    },
-    {
-      "player_id": "13337",
-      "name": "Emmett Johnson",
-      "position": "RB",
-      "team": "KC",
-      "injury_status": null,
-      "slot": "bench"
     },
     {
       "player_id": "1466",
@@ -128,6 +120,14 @@
       "team": "DET",
       "injury_status": null,
       "slot": "starter"
+    },
+    {
+      "player_id": "9228",
+      "name": "Bryce Young",
+      "position": "QB",
+      "team": "CAR",
+      "injury_status": null,
+      "slot": "bench"
     },
     {
       "player_id": "9756",
