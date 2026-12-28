@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-27T19:49:07.348Z",
-  "expires_at": "2026-12-27T23:49:07.348Z",
+  "verified_at": "2026-12-28T01:07:22.738Z",
+  "expires_at": "2026-12-28T05:07:22.738Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -90,14 +90,6 @@
       "slot": "starter"
     },
     {
-      "player_id": "7694",
-      "name": "Tommy Tremble",
-      "position": "TE",
-      "team": "CAR",
-      "injury_status": null,
-      "slot": "bench"
-    },
-    {
       "player_id": "8132",
       "name": "Tyler Allgeier",
       "position": "RB",
@@ -144,6 +136,14 @@
       "team": "DET",
       "injury_status": null,
       "slot": "starter"
+    },
+    {
+      "player_id": "JAX",
+      "name": "Jacksonville Jaguars",
+      "position": "DEF",
+      "team": "JAX",
+      "injury_status": null,
+      "slot": "bench"
     }
   ],
   "starter_ids": [
