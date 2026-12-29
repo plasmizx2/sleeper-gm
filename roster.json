@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-29T07:11:01.574Z",
-  "expires_at": "2026-12-29T11:11:01.574Z",
+  "verified_at": "2026-12-29T17:17:10.978Z",
+  "expires_at": "2026-12-29T21:17:10.978Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
   "league_id": "1413584821648687104",
   "league_name": "WET WILLYS",
   "season": "2026",
-  "week": 16,
+  "week": 17,
   "roster_id": 1,
   "source_urls": [
     "https://api.sleeper.app/v1/user/plasmiz",
@@ -23,7 +23,7 @@
       "position": "TE",
       "team": "BUF",
       "injury_status": "Questionable",
-      "slot": "bench"
+      "slot": "starter"
     },
     {
       "player_id": "11635",
@@ -31,7 +31,7 @@
       "position": "WR",
       "team": "LAC",
       "injury_status": null,
-      "slot": "bench"
+      "slot": "starter"
     },
     {
       "player_id": "12519",
@@ -39,7 +39,7 @@
       "position": "WR",
       "team": "CHI",
       "injury_status": null,
-      "slot": "starter"
+      "slot": "bench"
     },
     {
       "player_id": "12529",
@@ -122,26 +122,26 @@
       "slot": "bench"
     },
     {
-      "player_id": "9756",
-      "name": "Jordan Addison",
-      "position": "WR",
-      "team": "MIN",
-      "injury_status": null,
-      "slot": "starter"
-    },
-    {
-      "player_id": "DET",
-      "name": "Detroit Lions",
+      "player_id": "DAL",
+      "name": "Dallas Cowboys",
       "position": "DEF",
-      "team": "DET",
+      "team": "DAL",
       "injury_status": null,
-      "slot": "starter"
+      "slot": "bench"
     },
     {
       "player_id": "JAX",
       "name": "Jacksonville Jaguars",
       "position": "DEF",
       "team": "JAX",
+      "injury_status": null,
+      "slot": "starter"
+    },
+    {
+      "player_id": "PIT",
+      "name": "Pittsburgh Steelers",
+      "position": "DEF",
+      "team": "PIT",
       "injury_status": null,
       "slot": "bench"
     }
@@ -150,13 +150,13 @@
     "6770",
     "9221",
     "8151",
-    "9756",
+    "11635",
     "7564",
     "4217",
     "1466",
-    "12519",
+    "10236",
     "7042",
-    "DET"
+    "JAX"
   ],
   "empty_starter_slots": 0
 }
