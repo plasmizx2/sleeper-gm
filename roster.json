@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-30T06:32:24.832Z",
-  "expires_at": "2026-12-30T10:32:24.832Z",
+  "verified_at": "2026-12-30T17:01:28.385Z",
+  "expires_at": "2026-12-30T21:01:28.385Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -135,7 +135,7 @@
       "position": "DEF",
       "team": "JAX",
       "injury_status": null,
-      "slot": "starter"
+      "slot": "bench"
     },
     {
       "player_id": "PIT",
@@ -143,7 +143,7 @@
       "position": "DEF",
       "team": "PIT",
       "injury_status": null,
-      "slot": "bench"
+      "slot": "starter"
     }
   ],
   "starter_ids": [
@@ -156,7 +156,7 @@
     "1466",
     "10236",
     "7042",
-    "JAX"
+    "PIT"
   ],
   "empty_starter_slots": 0
 }
