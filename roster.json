@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-30T17:01:28.385Z",
-  "expires_at": "2026-12-30T21:01:28.385Z",
+  "verified_at": "2026-12-30T23:39:06.618Z",
+  "expires_at": "2026-12-31T03:39:06.618Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -50,6 +50,14 @@
       "slot": "reserve"
     },
     {
+      "player_id": "12533",
+      "name": "Jacory Croskey-Merritt",
+      "position": "RB",
+      "team": "WAS",
+      "injury_status": null,
+      "slot": "bench"
+    },
+    {
       "player_id": "1466",
       "name": "Travis Kelce",
       "position": "TE",
@@ -66,18 +74,18 @@
       "slot": "starter"
     },
     {
-      "player_id": "6770",
-      "name": "Joe Burrow",
-      "position": "QB",
-      "team": "CIN",
+      "player_id": "5119",
+      "name": "Jason Sanders",
+      "position": "K",
+      "team": "NYJ",
       "injury_status": null,
       "slot": "starter"
     },
     {
-      "player_id": "7042",
-      "name": "Tyler Bass",
-      "position": "K",
-      "team": "BUF",
+      "player_id": "6770",
+      "name": "Joe Burrow",
+      "position": "QB",
+      "team": "CIN",
       "injury_status": null,
       "slot": "starter"
     },
@@ -110,16 +118,8 @@
       "name": "Jahmyr Gibbs",
       "position": "RB",
       "team": "DET",
-      "injury_status": "Questionable",
-      "slot": "starter"
-    },
-    {
-      "player_id": "9228",
-      "name": "Bryce Young",
-      "position": "QB",
-      "team": "CAR",
       "injury_status": null,
-      "slot": "bench"
+      "slot": "starter"
     },
     {
       "player_id": "DAL",
@@ -155,7 +155,7 @@
     "4217",
     "1466",
     "10236",
-    "7042",
+    "5119",
     "PIT"
   ],
   "empty_starter_slots": 0
