@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-31T17:13:58.096Z",
-  "expires_at": "2026-12-31T21:13:58.096Z",
+  "verified_at": "2026-12-31T23:38:05.483Z",
+  "expires_at": "2027-01-01T03:38:05.483Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -118,7 +118,7 @@
       "name": "Jahmyr Gibbs",
       "position": "RB",
       "team": "DET",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "slot": "starter"
     },
     {
