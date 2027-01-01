@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2027-01-01T06:57:18.405Z",
-  "expires_at": "2027-01-01T10:57:18.405Z",
+  "verified_at": "2027-01-01T17:27:11.596Z",
+  "expires_at": "2027-01-01T21:27:11.596Z",
   "refresh_interval_hours": 3,
   "username": "plasmiz",
   "user_id": "1318510209970225152",
@@ -24,6 +24,14 @@
       "team": "BUF",
       "injury_status": "Questionable",
       "slot": "starter"
+    },
+    {
+      "player_id": "11593",
+      "name": "Brevyn Spann-Ford",
+      "position": "TE",
+      "team": "DAL",
+      "injury_status": null,
+      "slot": "bench"
     },
     {
       "player_id": "11635",
@@ -98,14 +106,6 @@
       "slot": "starter"
     },
     {
-      "player_id": "8132",
-      "name": "Tyler Allgeier",
-      "position": "RB",
-      "team": "ARI",
-      "injury_status": null,
-      "slot": "bench"
-    },
-    {
       "player_id": "8151",
       "name": "Kenneth Walker III",
       "position": "RB",
@@ -114,20 +114,20 @@
       "slot": "starter"
     },
     {
+      "player_id": "8205",
+      "name": "Isiah Pacheco",
+      "position": "RB",
+      "team": "DET",
+      "injury_status": null,
+      "slot": "bench"
+    },
+    {
       "player_id": "9221",
       "name": "Jahmyr Gibbs",
       "position": "RB",
       "team": "DET",
       "injury_status": "Questionable",
       "slot": "starter"
-    },
-    {
-      "player_id": "DAL",
-      "name": "Dallas Cowboys",
-      "position": "DEF",
-      "team": "DAL",
-      "injury_status": null,
-      "slot": "bench"
     },
     {
       "player_id": "JAX",
